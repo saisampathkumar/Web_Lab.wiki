@@ -8,7 +8,7 @@
 
  Chandrasekhar Pentakota – 30
 
-### Team :
+### Goal :
 
 The Main Objective of this assignment is to develop an Chat application. This
 application has to use Android Studio,Firebase to save and retrieve the data.
