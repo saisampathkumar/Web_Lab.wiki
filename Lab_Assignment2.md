@@ -6,7 +6,7 @@
 
  Anvesh Mandadi - 22
 
- Chandra Shekar – 30
+ Chandrasekhar Pentakota – 30
 
 ### Team :
 
